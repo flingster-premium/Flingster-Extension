@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Flingster Member Access",
+  "version": "1.0.0",
+  "description": "Authenticate and set your member session on Flingster.",
+  "permissions": ["cookies", "storage", "alarms"],
+  "host_permissions": [
+    "https://flingster.com/*",
+    "https://www.flingster.com/*",
+    "http://localhost:8787/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
